@@ -1,0 +1,25 @@
+Accession,Entry name,Protein,Organism,Length,TM,Family
+B2CPI6,PHT14_PETHY,Low affinity inorganic phosphate transporter 4,Petunia hybrida,529,12,major facilitator superfamily. Phosphate:H(+) symporter (TC 2.A.1.9) family
+B5RHV8,PHT14_LOTJA,Low affinity inorganic phosphate transporter 4,Lotus japonicus,528,12,major facilitator superfamily. Phosphate:H(+) symporter (TC 2.A.1.9) family
+B5X0N6,KEA6_ARATH,K(+) efflux antiporter 6,Arabidopsis thaliana,597,12,monovalent cation:proton antiporter 2 (CPA2) transporter (TC 2.A.37) family. KEA (TC 2.A.37.1) subfamily
+G7KDA1,PHT18_MEDTR,Low affinity inorganic phosphate transporter 8,Medicago truncatula,557,12,major facilitator superfamily. Phosphate:H(+) symporter (TC 2.A.1.9) family
+O23492,INT4_ARATH,Inositol transporter 4,Arabidopsis thaliana,582,12,major facilitator superfamily. Sugar transporter (TC 2.A.1.1) family
+O80605,SUC3_ARATH,Sucrose transport protein SUC3,Arabidopsis thaliana,594,12,glycoside-pentoside-hexuronide (GPH) cation symporter transporter (TC 2.A.2.4) family
+O82811,NRT21_ARATH,High-affinity nitrate transporter 2.1,Arabidopsis thaliana,530,12,major facilitator superfamily. Nitrate/nitrite porter (TC 2.A.1.8) family
+P23586,STP1_ARATH,Sugar transport protein 1,Arabidopsis thaliana,522,12,major facilitator superfamily. Sugar transporter (TC 2.A.1.1) family
+Q05085,PTR7_ARATH,Protein NRT1/ PTR FAMILY 6.3,Arabidopsis thaliana,590,12,major facilitator superfamily. Proton-dependent oligopeptide transporter (POT/PTR) (TC 2.A.17) family
+Q0ILJ3,SUT2_ORYSJ,Sucrose transport protein SUT2,Oryza sativa subsp. japonica,501,12,glycoside-pentoside-hexuronide (GPH) cation symporter transporter (TC 2.A.2.4) family
+Q10R54,SUT1_ORYSJ,Sucrose transport protein SUT1,Oryza sativa subsp. japonica,538,12,glycoside-pentoside-hexuronide (GPH) cation symporter transporter (TC 2.A.2.4) family
+Q38954,PHT21_ARATH,"Inorganic phosphate transporter 2-1, chloroplastic",Arabidopsis thaliana,587,12,inorganic phosphate transporter (PiT) (TC 2.A.20.2) family
+Q39228,STP4_ARATH,Sugar transport protein 4,Arabidopsis thaliana,514,12,major facilitator superfamily. Sugar transporter (TC 2.A.1.1) family
+Q39231,SUC2_ARATH,Sucrose transport protein SUC2,Arabidopsis thaliana,512,12,glycoside-pentoside-hexuronide (GPH) cation symporter transporter (TC 2.A.2.4) family
+Q39232,SUC1_ARATH,Sucrose transport protein SUC1,Arabidopsis thaliana,513,12,glycoside-pentoside-hexuronide (GPH) cation symporter transporter (TC 2.A.2.4) family
+Q41364,DIT1_SPIOL,"Dicarboxylate transporter 1, chloroplastic",Spinacia oleracea,569,12,SLC13A/DASS transporter (TC 2.A.47) family. DIT1 subfamily
+Q494P0,PHT17_ARATH,Probable inorganic phosphate transporter 1-7,Arabidopsis thaliana,535,12,major facilitator superfamily. Phosphate:H(+) symporter (TC 2.A.1.9) family
+Q4PSF4,DTX52_ARATH,Protein DETOXIFICATION 52,Arabidopsis thaliana,508,12,multi antimicrobial extrusion (MATE) (TC 2.A.66.1) family
+Q66GI9,ANTR4_ARATH,"Probable anion transporter 4, chloroplastic",Arabidopsis thaliana,533,12,major facilitator superfamily. Sodium/anion cotransporter (TC 2.A.1.14) family
+Q66GQ5,RWA3_ARATH,Protein REDUCED WALL ACETYLATION 3,Arabidopsis thaliana,540,12,PC-esterase family. CASD1 subfamily
+Q69JW3,SUT5_ORYSJ,Sucrose transport protein SUT5,Oryza sativa subsp. japonica,535,12,glycoside-pentoside-hexuronide (GPH) cation symporter transporter (TC 2.A.2.4) family
+Q6YK44,SUT4_ORYSJ,Sucrose transport protein SUT4,Oryza sativa subsp. japonica,595,12,glycoside-pentoside-hexuronide (GPH) cation symporter transporter (TC 2.A.2.4) family
+Q84MA8,AZG2_ARATH,Adenine/guanine permease AZG2,Arabidopsis thaliana,530,12,nucleobase:cation symporter-2 (NCS2) (TC 2.A.40) family. Azg-like subfamily
+Q8GSG4,PHT14_MEDTR,Low affinity inorganic phosphate transporter 4,Medicago truncatula,528,12,major facilitator superfamily. Phosphate:H(+) symporter (TC 2.A.1.9) family
