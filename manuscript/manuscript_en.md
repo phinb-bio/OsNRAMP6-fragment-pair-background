@@ -162,7 +162,7 @@ For co-folded fragment pairs of polytopic membrane transporters, a high ipTM is 
 
 ## Data availability
 
-The locked background set, the two preregistration documents, the prediction notebooks, the complete per-job metric tables and the figure-drawing scripts are available at https://github.com/phinb-bio. All protein sequences are from UniProt under the accessions listed in Table 1.
+The locked background set, the preregistration documents, the ColabFold notebooks for every run including the superseded versions, the complete per-job interface metric tables and the manuscript figures are available at https://github.com/phinb-bio/OsNRAMP6-fragment-pair-background (CC BY 4.0). All protein sequences are from UniProt under the accessions listed in Table 1.
 
 ## Use of artificial intelligence
 

@@ -162,7 +162,7 @@ Với các cặp mảnh gấp đồng thời của protein vận chuyển màng 
 
 ## Khả năng tiếp cận dữ liệu
 
-Bộ nền đã khoá, hai tài liệu tiền đăng ký, các notebook dự đoán, bảng chỉ số đầy đủ cho từng job và các script vẽ hình đều có tại https://github.com/phinb-bio. Mọi trình tự protein lấy từ UniProt theo các accession liệt kê ở Bảng 1.
+Bộ nền đã khoá, các tài liệu tiền đăng ký, toàn bộ notebook ColabFold kể cả những bản đã bị thay thế, bảng chỉ số giao diện đầy đủ cho từng job và các hình của bản thảo đều có tại https://github.com/phinb-bio/OsNRAMP6-fragment-pair-background (CC BY 4.0). Mọi trình tự protein lấy từ UniProt theo các accession liệt kê ở Bảng 1.
 
 ## Sử dụng trí tuệ nhân tạo
 
